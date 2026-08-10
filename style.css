@@ -45,6 +45,13 @@ nav {
 nav a {
   text-decoration: none;
   color: #2b2b2b;
+
+  &:hover{
+
+  color: red;
+
+  }
+
 }
 
 .imagem2 {
@@ -89,4 +96,62 @@ nav a {
   width: fit-content;
   margin-top: 15px;
   background-color: #038f26;
+
+  &:hover{
+
+ background-color: #e9e9e9;
+
+  }
+}
+
+.bolsas{
+
+display: flex;
+justify-content: space-between;
+margin-top: 100px;
+
+.bolsa{
+
+display: flex;
+flex-direction: column;
+align-items: center;
+
+img{
+
+width: 250px;
+
+}
+
+&:hover{
+
+transform: scale(1.1);
+
+}
+
+}
+
+}
+
+.sacolas{
+
+display: flex;
+justify-content: space-between;
+margin-top: 100px;
+
+.sacola{
+
+display: flex;
+flex-direction: column;
+align-items: center;
+
+img{
+
+width: 250px;
+
+
+
+}
+
+}
+
 }
