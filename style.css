@@ -104,34 +104,6 @@ nav a {
   }
 }
 
-.bolsas{
-
-display: flex;
-justify-content: space-between;
-margin-top: 100px;
-
-.bolsa{
-
-display: flex;
-flex-direction: column;
-align-items: center;
-
-img{
-
-width: 250px;
-
-}
-
-&:hover{
-
-transform: scale(1.1);
-
-}
-
-}
-
-}
-
 .sacolas{
 
 display: flex;
@@ -146,12 +118,125 @@ align-items: center;
 
 img{
 
-width: 250px;
+width: 280px;
 
+}
 
+  h1{
+
+  margin-bottom: 10px;
+
+  }
+
+  &:hover{
+
+transform: scale(1.1);
 
 }
 
 }
 
+}
+
+.bolsas{
+
+display: flex;
+justify-content: space-between;
+margin-top: 100px;
+
+.bolsa{
+
+display: flex;
+flex-direction: column;
+align-items: center;
+
+img{
+
+width: 280px;
+
+}
+
+h1{
+
+  margin-bottom: 10px;
+
+}
+
+&:hover{
+
+transform: scale(1.1);
+
+}
+
+}
+
+}
+
+.infos{
+
+display: flex;
+justify-content: center;
+margin-top: 150px;
+
+.redes{
+
+display: flex;
+align-items: center;
+gap: 25px;
+
+img{
+
+width: 30px;
+
+&:hover{
+
+transform: scale(1.1);
+filter: brightness(0.7);
+
+}
+
+}
+
+}
+
+}
+
+.priv{
+
+display: flex;
+justify-content: center;
+margin-top: 20px;
+
+.termos{
+
+display: flex;
+align-items: center;
+gap: 50px;
+
+a{
+
+text-decoration: none;
+color: black;
+
+&:hover{
+
+transform: scale(1.1);
+color: red;
+
+}
+
+}
+
+}
+
+}
+
+.footer{
+
+  display: flex;
+  justify-content: center;
+  background-color: #585454b0;
+  color: #ffffff;
+  padding: 15px;
+  margin-top: 10px;
 }
